@@ -32,7 +32,7 @@ This work develops a community health intervention focused on HRI prevention, re
 </p>
 
 ## Publications
-- Hanna Suzuki, "Heat Illness Education in High School Sports and Marching Bands", In *Proc. of 14th International Young Researchers' Conference (IYRC)*, oral presentation paper, January 2027. publisher page, [preprint](./doc/iyrc26hri-intervention.pdf), [presentation slides](), video. 
+- Hanna Suzuki, "Heat Illness Education in High School Sports and Marching Bands", In *Proc. of 14th International Young Researchers' Conference (IYRC)*, oral presentation paper, January 2027. publisher page, [preprint](./doc/iyrc26hri-intervention.pdf), [presentation slides](https://docs.google.com/presentation/d/1ThW0912xU9dhFJisNwMn631hJCXGupryULlgKlrV-cE/edit?usp=sharing), video. 
 
 
 ## Relevant Projects
